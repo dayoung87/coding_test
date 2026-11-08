@@ -15,6 +15,13 @@ inputs = list(map(int, input().split()))
 
 list() 함수 사용
 
+### 리스트 기본값 셋팅
+``` py
+count = [0 for _ in range(10)]
+```
+
+10개 요소 0으로 초기화
+
 ## 수학
 ### 절대값
 ``` py
