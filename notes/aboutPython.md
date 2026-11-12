@@ -15,6 +15,11 @@ inputs = list(map(int, input().split()))
 
 list() 함수 사용
 
+### 2중 list로 받기
+``` py
+arr = [list(map(int,input().split())) for _ in range(N)]
+```
+
 ### 리스트 기본값 셋팅
 ``` py
 count = [0 for _ in range(10)]
