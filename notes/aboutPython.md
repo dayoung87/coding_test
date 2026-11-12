@@ -42,6 +42,11 @@ import math
 math.ceil()
 ```
 
+### 반올림
+```py
+round()
+```
+
 ### 진법 변환
 ```py
 bin()   # 10진수 -> 2진수
