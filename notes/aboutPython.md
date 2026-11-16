@@ -23,6 +23,7 @@ arr = [list(map(int,input().split())) for _ in range(N)]
 ### 리스트 기본값 셋팅
 ``` py
 count = [0 for _ in range(10)]
+count = [[0]*N for _ in range(N)]
 ```
 
 10개 요소 0으로 초기화
