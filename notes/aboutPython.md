@@ -20,6 +20,29 @@ list() 함수 사용
 arr = [list(map(int,input().split())) for _ in range(N)]
 ```
 
+## 연산자
+### in
+특정 값이 포함되어 있는지 확인.
+
+Boolean 값 리턴.
+
+``` py
+# 문자열에서 사용
+word = "abcde"
+
+print("c" in word)  # True
+print("z" in word)  # False
+print("cd" in word) # True
+```
+``` py
+# 리스트에서 사용
+wordList = ["a", "bc", "d"]
+
+print("bc" in wordList)  # True
+print("z" in wordList)  # False
+```
+
+
 ## 수학
 ### 절대값
 ``` py
@@ -73,6 +96,19 @@ chr()   # 아스키코드 -> 문자
 ### 숫자를 문자로 변환
 ```py
 str(n)
+```
+
+### 특정 문자열 찾아 교체하기
+원본 문자열은 변경되지 않음.
+```py
+word = "hello world"
+result = word.replace("world", "python")
+print(result)   # hello python
+```
+```py
+# 교체 횟수 지정
+word = "aaaa"
+print(word.replace("a", "*", 2))    # **aa
 ```
 
 ## 자료 구조
